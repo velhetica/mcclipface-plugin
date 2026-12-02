@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "mcclipface",
+  "version": "5.2.5",
+  "description": "Live coupon codes, promo codes, deals and price checks across many stores, so your assistant can help you buy with them. Free, no account.",
+  "author": {
+    "name": "GetClippy LLC",
+    "email": "hello@mcclipface.com",
+    "url": "https://mcclipface.com"
+  },
+  "homepage": "https://mcclipface.com",
+  "license": "LicenseRef-Proprietary",
+  "keywords": [
+    "best price",
+    "price check",
+    "coupon",
+    "promo code",
+    "discount code",
+    "deals",
+    "shopping"
+  ]
+}
